@@ -1,0 +1,425 @@
+@font-face{
+    font-display: swap;
+    font-family: "ABC Ginto Nord";
+    font-style: normal;
+    font-weight: 800;
+    src: url("./Assets/fonts/abc-ginto-nord-800.woff2") format("woff2");
+}
+
+@font-face{
+    font-display: swap;
+    font-family: "gg sans";
+    font-style: normal;
+    font-weight: 400;
+    src: url("./Assets/fonts/gg-sans-400.woff2") format("woff2");
+}
+
+@font-face{
+    font-display: swap;
+    font-family: "gg sans";
+    font-style: normal;
+    font-weight: 500;
+    src: url("./Assets/fonts/gg-sans-500.woff2") format("woff2");
+}
+
+@font-face{
+    font-display: swap;
+    font-family: "gg sans";
+    font-style: normal;
+    font-weight: 600;
+    src: url("./Assets/fonts/gg-sans-600.woff2") format("woff2");
+}
+
+@font-face{
+    font-display: swap;
+    font-family: "gg sans";
+    font-style: normal;
+    font-weight: 700;
+    src: url("./Assets/fonts/gg-sans-700.woff2") format("woff2");
+}
+
+@font-face{
+    font-display: swap;
+    font-family: "gg sans";
+    font-style: normal;
+    font-weight: 800;
+    src: url("./Assets/fonts/gg-sans-800.woff2") format("woff2");
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+body{
+    background: #020314;
+    font-family: "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+main{
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        url("./Assets/imageye___-_imgi_26_6634cb38dc3cb7acca8fa801_BKG.webp") center / cover no-repeat,
+        #2634d2;
+    min-height: 100vh;
+    color: white;
+    padding: 30px 50px;
+
+}
+
+main::before,
+main::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+main::before{
+    background:
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 16.4% 24.5% / 26px 26px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 59.7% 15.6% / 35px 35px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 84.8% 11.7% / 21px 21px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 94.1% 56.8% / 31px 31px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 26.5% 66.4% / 24px 24px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 71.8% 63.2% / 28px 28px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 8.6% 80.4% / 22px 22px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 38.2% 82.4% / 20px 20px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 49.8% 42.1% / 18px 18px no-repeat,
+        url("./Assets/664b170f1a3ff24179d84bfb_Property 1=star_lg.webp") 64.4% 41.2% / 16px 16px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 4.3% 3.8% / 10px 10px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 17.4% 13.6% / 9px 9px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 34% 13.3% / 12px 12px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 55.6% 20.6% / 12px 12px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 73.9% 26.6% / 10px 10px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 83.6% 14.2% / 9px 9px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 92.1% 64.1% / 8px 8px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 31.2% 42.1% / 8px 8px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 47.8% 72.6% / 9px 9px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 68.4% 81.3% / 10px 10px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 89.3% 34.7% / 8px 8px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 12.8% 61.4% / 7px 7px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 22.4% 78.5% / 7px 7px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 57.3% 70.6% / 8px 8px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 79.8% 75.4% / 7px 7px no-repeat,
+        url("./Assets/664b167375be889038da5624_Property 1box=star_m.webp") 94.8% 79.2% / 7px 7px no-repeat;
+    opacity: 0.95;
+}
+
+main::after{
+    background:
+        radial-gradient(ellipse at 0% 0%, rgba(0, 0, 0, 0.54) 0%, rgba(0, 0, 0, 0.36) 18%, transparent 42%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.3) 12%, rgba(0, 0, 0, 0.12) 20%, transparent 29%),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0.34) 9%, rgba(0, 0, 0, 0.16) 19%, transparent 31%);
+    opacity: 1;
+}
+
+.decor-float{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.decor-crown,
+.decor-trophy{
+    position: absolute;
+    display: block;
+    will-change: transform;
+}
+
+.decor-crown{
+    top: 90px;
+    left: 500px;
+    width: 190px;
+    height: 190px;
+    background: url("./Assets/67289e5f46184d64b999a971_Sebg2t 1 10.webp") center / contain no-repeat;
+    animation: floatCrown 11s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.decor-trophy{
+    top: 43.5%;
+    left: 83.2%;
+    width: 140px;
+    height: 140px;
+    background: url("./Assets/6728a56d43ac167d70bfb953_Set bg1 14.webp") center / contain no-repeat;
+    animation: floatTrophy 13s ease-in-out infinite reverse;
+    transform-origin: center;
+}
+
+@keyframes starFade {
+    0%, 100% {
+        opacity: 0.16;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+}
+
+@keyframes floatCrown {
+    0%, 100% {
+        transform: translate(-15px, -10px) rotate(-1.2deg);
+    }
+    50% {
+        transform: translate(10px, 7px) rotate(1.4deg);
+    }
+}
+
+@keyframes floatTrophy {
+    0%, 100% {
+        transform: translate(8px, -9px) rotate(1deg);
+    }
+    50% {
+        transform: translate(-9px, 5px) rotate(-1.2deg);
+    }
+}
+
+.stars-layer{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.star{
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    animation: starFade var(--duration, 5s) ease-in-out infinite;
+    animation-delay: var(--delay, 0s);
+    will-change: opacity, transform;
+}
+
+.star-lg{
+    width: 26px;
+    height: 26px;
+}
+
+.star-sm{
+    width: 10px;
+    height: 10px;
+}
+
+.star-xs{
+    width: 7px;
+    height: 7px;
+}
+
+.dot{
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 6px rgba(236, 218, 255, 0.65);
+    animation: starFade var(--duration, 3s) ease-in-out infinite;
+    animation-delay: var(--delay, 0s);
+}
+
+main > *{
+    position: relative;
+    z-index: 1;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    align-items: center;
+    gap: 15px;
+    margin-right: 100px;
+}
+
+.span-flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px 5px;
+    transition: background-color 0.2s linear;
+    
+}
+
+
+.span-flex:hover{
+    background-color: #5865f2;
+    color: white;
+    padding: 12px 10px;
+    border-radius: 12px;
+}
+
+
+
+
+.log-in{
+    background-color: #ffffff;
+    font-size: 17px;
+    font-weight:700;
+    padding: 16px 20px;
+    border-radius: 24px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    padding-left: 150px;
+
+}
+
+.hero-title{
+    width: 35%;
+    position: relative;
+}
+
+.hero-title h1{
+    font-family: "ABC Ginto Nord", "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 40px;
+    word-spacing: 3px;
+    margin-top: 140px;
+}
+
+.hero-title p{
+    font-size: 24px;
+    text-align: left;
+    width: 90%;
+    margin-top: 14px;
+    font-weight: 500;
+    line-height: 30.4px;
+    
+}
+
+.pc{
+    margin-top: 0px;
+    margin-left: 90px;
+    position: absolute;
+    top: 70px;
+}
+
+.first-girl{
+    position: absolute;
+    top: 370px;
+    left: 540px;
+}
+
+.first-guy{
+    position: absolute;
+    top: 350px;
+    right: 130px;
+}
+
+.clyde{
+    position: absolute;
+    top: 480px;
+    left: 620px;
+    animation-name: clyde;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+
+@keyframes clyde {
+    0%{
+        transform: translateY(5px);
+    }
+
+    50%{
+        transform: translateY(0px);
+    }
+
+    100%{
+        transform: translateY(-10px);
+    }
+}
+
+.wumpus{   
+    position: absolute;
+    top: 445px;
+    left: 800px;
+
+}
+
+.leaf{   
+    position: absolute;
+    top: 415px;
+    left: 790px;
+    animation: leaf 7s infinite 0s linear alternate ;
+}
+
+@keyframes leaf {
+
+    25%{
+        transform: rotateZ(10deg);
+    }
+
+    50%{
+        transform: rotateZ(0deg);
+    }
+    75%{
+        transform: rotateZ(-10deg);
+    }
+}
+
+.two-buttons{
+    position: absolute;
+    left:330px;
+    margin-top: 66%;
+    display: flex;
+    gap: 10px;
+}
+
+.download-win{
+    background-color: #ffffff;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 24px;
+    /* padding: 20px; */
+    border-radius: 15px;
+    border: none;
+    width: 320px;
+}
+
+.open-browser{
+    background-color: #5865f2;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 24px;
+    padding: 20px;
+    width: 320px;
+    border-radius: 15px;
+    border: none;
+}
+
+.second-section{
+    margin-top: 25%;
+}
+
+
+
+
