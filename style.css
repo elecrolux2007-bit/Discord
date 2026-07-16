@@ -56,6 +56,7 @@
 body{
     background: #020314;
     font-family: "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
 }
 
 main{
@@ -250,8 +251,8 @@ main > *{
     justify-content: space-around;
     list-style: none;
     align-items: center;
-    gap: 15px;
-    margin-right: 100px;
+    gap: 0px;
+    margin-right: 10px;
 }
 
 .span-flex{
@@ -259,16 +260,15 @@ main > *{
     align-items: center;
     justify-content: center;
     margin: 0px 5px;
-    transition: background-color 0.2s linear;
-    
+    padding: 12px 10px;
+    border-radius: 12px;
+    transition: background-color 0.2s linear, color 0.2s linear;
 }
-
 
 .span-flex:hover{
     background-color: #5865f2;
     color: white;
-    padding: 12px 10px;
-    border-radius: 12px;
+    cursor: pointer;
 }
 
 
@@ -278,7 +278,7 @@ main > *{
     background-color: #ffffff;
     font-size: 17px;
     font-weight:700;
-    padding: 16px 20px;
+    padding: 14px 22px;
     border-radius: 24px;
 }
 
@@ -390,7 +390,7 @@ main > *{
     left:330px;
     margin-top: 66%;
     display: flex;
-    gap: 10px;
+    gap: 30px;
 }
 
 .download-win{
